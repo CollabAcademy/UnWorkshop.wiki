@@ -1,4 +1,4 @@
-**See https://github.com/CIVICS/civics-site/wiki for original content source for this page.  Future content revisions may continue in part on the CIVICS organization wiki.** 
+**See https://github.com/CIVICS/civics-site/wiki for original content source for this page.  Future content revisions may continue in part in the GitHub [CIVICS organization](https://github.com/CIVICS)** 
 ## Prior Mass Participatory Innovation Project Documentation  
 
 * Mass-Scale Creative Design and Innovation Factories: https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaboration/0_DesignConcept/Mass-Scale%20Creative%20Design%20and%20Innovation%20Factories%20_%20DazzaGreenwood.pdf
